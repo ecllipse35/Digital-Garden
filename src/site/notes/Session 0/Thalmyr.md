@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/session-0/thalmyr/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/session-0/thalmyr/","dg-note-properties":{}}
 ---
 
 
