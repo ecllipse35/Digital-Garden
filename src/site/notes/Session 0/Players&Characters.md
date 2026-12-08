@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/session-0/players-and-characters/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/session-0/players-and-characters/","dg-note-properties":{}}
 ---
 
 
