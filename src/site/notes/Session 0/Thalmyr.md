@@ -2,9 +2,7 @@
 {"dg-publish":true,"permalink":"/session-0/thalmyr/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
-
-
-
+![iIJsGhw.png](/img/user/iIJsGhw.png)
 
 Mossridge village - Starting town
 	Has tavern
